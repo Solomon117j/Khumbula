@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Khumbuto Dashboard</title>
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dashboard-page">
+  <div class="dashboard-glow dashboard-glow-left"></div>
+  <div class="dashboard-glow dashboard-glow-right"></div>
+  <main class="dashboard-shell">
+    <section class="hero-panel">
+      <div class="hero-copy">
+        <div class="hero-topbar">
+          <div>
+            <p class="eyebrow">Study calm. Recall faster.</p>
+            <h1>Khumbuto Dashboard</h1>
+          </div>
+          <div class="hero-actions">
+            <button id="openSettings" class="secondary-action" type="button">Settings</button>
+          </div>
+        </div>
+        <p>Build lectures, collect flashcards, and work through what is due before it fades. Everything here is tuned for short, steady review sessions.</p>
+      </div>
+
+      <div class="hero-stats">
+        <article class="stat-card">
+          <span id="totalLectures" class="stat-value">0</span>
+          <span class="stat-label">Lectures</span>
+        </article>
+        <article class="stat-card stat-card-accent">
+          <span id="totalCards" class="stat-value">0</span>
+          <span class="stat-label">Cards</span>
+        </article>
+        <article class="stat-card stat-card-warm">
+          <span id="dueNow" class="stat-value">0</span>
+          <span class="stat-label">Due now</span>
+        </article>
+      </div>
+    </section>
+
+    <div id="welcomeBanner" class="welcome-banner" hidden></div>
+
+    <div class="dashboard-grid">
+      <section class="panel add-lecture-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Capture a topic</p>
+            <h2>Add Lecture</h2>
+          </div>
+        </div>
+        <label class="field" for="lectureTitle">
+          <span>Lecture title</span>
+          <input id="lectureTitle" placeholder="Molecular Biology Week 3" />
+        </label>
+        <label class="field" for="lectureDesc">
+          <span>Short description</span>
+          <textarea id="lectureDesc" placeholder="Key concepts, focus areas, or exam themes"></textarea>
+        </label>
+        <button id="addLecture" class="primary-action">Create Lecture</button>
+      </section>
+
+      <section class="panel review-queue-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Practice now</p>
+            <h2>Review Queue</h2>
+          </div>
+          <span id="reviewQueueMeta" class="pill">Checking queue</span>
+        </div>
+        <div id="reviewQueue" class="review-queue"></div>
+      </section>
+
+      <section class="panel lecture-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Your knowledge base</p>
+            <h2>Lectures</h2>
+          </div>
+        </div>
+        <div id="lectureList" class="lecture-list"></div>
+      </section>
+
+      <section class="panel premium-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Monetisation</p>
+            <h2>Premium Tools</h2>
+          </div>
+          <span id="premiumPlanBadge" class="pill">Free plan</span>
+        </div>
+        <div id="premiumNotice" class="premium-notice" hidden>
+          <div>
+            <p id="premiumNoticeEyebrow" class="premium-notice-eyebrow">Feature ready</p>
+            <h3 id="premiumNoticeTitle">Premium feature</h3>
+            <p id="premiumNoticeCopy" class="premium-notice-copy"></p>
+          </div>
+          <div class="premium-notice-actions">
+            <button id="premiumNoticeAction" class="primary-action" type="button">Open Billing</button>
+            <button id="premiumNoticeDismiss" class="ghost-action" type="button">Close</button>
+          </div>
+        </div>
+        <div id="premiumTools" class="premium-tools-grid"></div>
+      </section>
+
+      <section id="reviewPanel" class="panel review-panel" hidden>
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Active review</p>
+            <h2>Review Card</h2>
+          </div>
+          <span id="reviewMeta" class="pill">Ready</span>
+        </div>
+
+        <div class="review-focus">
+          <div class="review-block">
+            <span class="review-label">Question</span>
+            <h3 id="cardQuestion"></h3>
+          </div>
+
+          <div id="answerBlock" class="review-block answer-block" hidden>
+            <span class="review-label">Answer</span>
+            <p id="cardAnswer"></p>
+          </div>
+
+          <button id="showAnswer" class="primary-action">Reveal Answer</button>
+
+          <div id="qualityButtons" class="quality-panel" hidden>
+            <p class="quality-copy">How well did you remember it?</p>
+            <div class="rating-controls">
+              <button data-quality="0" class="rating-button"><strong>0</strong><span>Blank</span></button>
+              <button data-quality="1" class="rating-button"><strong>1</strong><span>Hard</span></button>
+              <button data-quality="2" class="rating-button"><strong>2</strong><span>Weak</span></button>
+              <button data-quality="3" class="rating-button"><strong>3</strong><span>Okay</span></button>
+              <button data-quality="4" class="rating-button"><strong>4</strong><span>Good</span></button>
+              <button data-quality="5" class="rating-button"><strong>5</strong><span>Locked</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

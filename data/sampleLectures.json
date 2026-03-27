@@ -1,0 +1,11 @@
+[
+  {
+    "id": "lecture-sample-1",
+    "title": "Sample Biology",
+    "description": "Basics of cells and genetics",
+    "cards": [
+      {"question": "What is the basic unit of life?", "answer": "The cell"},
+      {"question": "What does DNA stand for?", "answer": "Deoxyribonucleic Acid"}
+    ]
+  }
+]

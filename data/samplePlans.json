@@ -1,0 +1,52 @@
+{
+  "plans": [
+    {
+      "id": "free",
+      "tier": "free",
+      "billingCycle": null,
+      "statusLabel": "Free",
+      "priceLabel": "E0",
+      "amountValue": "0",
+      "currencyCode": "SZL",
+      "features": {
+        "aiQuiz": false,
+        "smartRecommendations": false,
+        "analytics": false,
+        "sync": false,
+        "pdfExport": false
+      }
+    },
+    {
+      "id": "premium-monthly",
+      "tier": "premium",
+      "billingCycle": "monthly",
+      "statusLabel": "Premium Monthly",
+      "priceLabel": "E79/month",
+      "amountValue": "79",
+      "currencyCode": "SZL",
+      "features": {
+        "aiQuiz": true,
+        "smartRecommendations": true,
+        "analytics": true,
+        "sync": true,
+        "pdfExport": true
+      }
+    },
+    {
+      "id": "premium-yearly",
+      "tier": "premium",
+      "billingCycle": "yearly",
+      "statusLabel": "Premium Yearly",
+      "priceLabel": "E790/year",
+      "amountValue": "790",
+      "currencyCode": "SZL",
+      "features": {
+        "aiQuiz": true,
+        "smartRecommendations": true,
+        "analytics": true,
+        "sync": true,
+        "pdfExport": true
+      }
+    }
+  ]
+}
